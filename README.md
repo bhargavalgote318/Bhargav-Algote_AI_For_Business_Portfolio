@@ -8,7 +8,7 @@
 
 ## Overview
 
-This repository showcases my work for Part 2 of the AI for Business course. It reflects my exploration of artificial intelligence concepts, practical machine learning techniques, and their relevance to solving business and technological problems.
+This repository showcases my work of the AI for Business course. It reflects my exploration of artificial intelligence concepts, practical machine learning techniques, and their relevance to solving business and technological problems.
 
 Through the assigned projects, I worked on applying concepts through practical exercises and explored how AI-based approaches can help analyze information, identify patterns, and support data-driven decisions.
 
@@ -43,7 +43,7 @@ My intention was to use these tools responsibly to improve my learning experienc
 
 ## Project Work
 
-The practical exercises and completed project notebooks for Part 2 are available in the Google Drive folder linked below.
+The practical exercises and completed project notebooks are available in the Google Drive folder linked below.
 
 These materials document my implementation work, experimentation, and learning throughout the assignment.
 
