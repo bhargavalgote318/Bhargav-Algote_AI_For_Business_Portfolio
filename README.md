@@ -1,6 +1,4 @@
-
-# AI for Business – Part 2
-### Applied Artificial Intelligence and Machine Learning Portfolio
+## Applied Artificial Intelligence and Machine Learning Portfolio
 
 **Student Name:** Bhargav Algote
 
